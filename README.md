@@ -2,6 +2,12 @@
 
 Streamlit app that walks through a full Random Forest workflow: data loading, preprocessing, EDA, feature engineering, training, prediction, and evaluation.
 
+## Live App
+- https://random-forest-proj.streamlit.app/
+
+## Screenshot
+![App Screenshot](image.png)
+
 ## Project Structure
 - app.py: Streamlit application
 - data/raw/RF datasets.csv: input dataset
